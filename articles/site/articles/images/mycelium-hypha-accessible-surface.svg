@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Whole barley grain whose small pores the fungal hyphae cannot enter, ground barley pieces that expose more surface the hyphae can reach and bind, and a compression test in which the ground-barley composite reaches a higher peak stress">
+<title>More reachable surface, stronger binding: whole versus ground nutrient in a living mycelium composite</title>
+<rect width="1200" height="675" fill="#FAF8F3"/>
+<rect y="560" width="1200" height="115" fill="#E8ECDF"/>
+<line x1="0" y1="560" x2="1200" y2="560" stroke="#D5DACC" stroke-width="2"/>
+
+<!-- ===== Panel 1: whole grain ===== -->
+<text x="200" y="78" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="19" fill="#14332E">WHOLE GRAIN</text>
+<ellipse cx="200" cy="300" rx="130" ry="170" fill="#F2E3D8" stroke="#14332E" stroke-width="2"/>
+<!-- small inaccessible pores -->
+<g fill="#A6481F">
+  <circle cx="160" cy="220" r="4"/><circle cx="190" cy="250" r="3"/><circle cx="230" cy="215" r="4"/><circle cx="215" cy="270" r="3"/>
+  <circle cx="150" cy="300" r="4"/><circle cx="185" cy="320" r="3"/><circle cx="240" cy="310" r="4"/><circle cx="205" cy="350" r="3"/>
+  <circle cx="165" cy="380" r="4"/><circle cx="235" cy="375" r="3"/><circle cx="195" cy="410" r="4"/><circle cx="225" cy="160" r="3"/>
+  <circle cx="175" cy="170" r="3"/><circle cx="260" cy="260" r="3"/><circle cx="135" cy="350" r="3"/><circle cx="255" cy="420" r="3"/>
+</g>
+<!-- hyphae only on outside -->
+<g fill="none" stroke="#3F7A55" stroke-width="2" stroke-linecap="round">
+  <path d="M60 150 Q80 140 92 172"/><path d="M48 300 Q60 290 72 300"/><path d="M60 450 Q80 440 95 425"/>
+  <path d="M340 160 Q320 150 308 175"/><path d="M352 310 Q340 300 328 305"/><path d="M340 455 Q318 445 305 425"/>
+</g>
+<text x="200" y="508" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" fill="#A6481F">pores &lt; 10.5 µm</text>
+<text x="200" y="532" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" fill="#14332E">hyphae stay outside</text>
+
+<!-- arrow grind -->
+<g stroke="#14332E" stroke-width="2" fill="none">
+  <line x1="352" y1="300" x2="430" y2="300"/>
+  <path d="M420 290 L432 300 L420 310" stroke-linejoin="round"/>
+</g>
+<text x="392" y="282" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" fill="#14332E">GRIND</text>
+
+<!-- ===== Panel 2: ground pieces with hyphae ===== -->
+<text x="600" y="78" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="19" fill="#14332E">GROUND</text>
+<g fill="#F2E3D8" stroke="#14332E" stroke-width="2" stroke-linejoin="round">
+  <path d="M480 170 L548 152 L566 210 L500 232 Z"/>
+  <path d="M620 140 L690 160 L676 222 L610 206 Z"/>
+  <path d="M520 290 L590 270 L604 340 L530 352 Z"/>
+  <path d="M650 280 L718 300 L700 364 L640 344 Z"/>
+  <path d="M490 420 L556 404 L572 466 L500 478 Z"/>
+  <path d="M620 410 L690 420 L684 486 L614 470 Z"/>
+</g>
+<g fill="#A6481F"><circle cx="530" cy="195" r="3"/><circle cx="650" cy="185" r="3"/><circle cx="565" cy="315" r="3"/><circle cx="680" cy="330" r="3"/><circle cx="530" cy="445" r="3"/><circle cx="650" cy="448" r="3"/></g>
+<!-- hyphae network binding pieces -->
+<g fill="none" stroke="#3F7A55" stroke-width="2" stroke-linecap="round">
+  <path d="M566 200 Q590 190 615 180"/><path d="M548 230 Q560 255 560 282"/><path d="M670 222 Q682 255 684 296"/>
+  <path d="M604 320 Q625 320 645 312"/><path d="M548 350 Q545 380 535 405"/><path d="M690 362 Q680 390 665 418"/>
+  <path d="M572 450 Q595 440 616 440"/><path d="M500 232 Q470 260 472 290 Q478 330 520 320"/><path d="M718 320 Q745 360 712 400 Q700 412 690 420"/>
+  <path d="M590 270 Q600 245 625 210"/><path d="M604 340 Q620 380 620 410"/><path d="M640 344 Q610 360 600 405"/>
+</g>
+<text x="600" y="532" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" fill="#3F7A55">hyphae reach and bind</text>
+
+<!-- arrow to test -->
+<g stroke="#14332E" stroke-width="2" fill="none">
+  <line x1="752" y1="300" x2="820" y2="300"/>
+  <path d="M810 290 L822 300 L810 310" stroke-linejoin="round"/>
+</g>
+
+<!-- ===== Panel 3: compression result bars ===== -->
+<text x="1000" y="78" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="19" fill="#14332E">PEAK STRESS</text>
+<!-- axis -->
+<line x1="860" y1="470" x2="1140" y2="470" stroke="#14332E" stroke-width="2"/>
+<line x1="860" y1="470" x2="860" y2="130" stroke="#14332E" stroke-width="2"/>
+<!-- scale: 30 kPa = 320 px; whole 22.26 -> 237; ground 28.57 -> 305 -->
+<rect x="900" y="233" width="80" height="237" fill="#F2E3D8" stroke="#14332E" stroke-width="2"/>
+<rect x="1020" y="165" width="80" height="305" fill="#B5CBA0" stroke="#14332E" stroke-width="2"/>
+<text x="940" y="220" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="17" fill="#14332E">22.3</text>
+<text x="1060" y="152" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="17" fill="#14332E">28.6</text>
+<text x="940" y="498" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" fill="#14332E">whole</text>
+<text x="1060" y="498" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" fill="#14332E">ground</text>
+<text x="1000" y="532" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" fill="#14332E">kPa, mean of 3</text>
+
+<!-- footer strip -->
+<text x="600" y="612" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="17" fill="#14332E">beechwood + 10 % barley · living, not pressed · 4 weeks</text>
+</svg>
