@@ -99,7 +99,9 @@ section{padding-block:clamp(28px,4vw,48px)}
 footer{border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;padding-block:28px}
 footer .fb{font-family:var(--display);font-size:1.3rem;color:var(--ink);letter-spacing:.02em}
-footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+footer nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px}
+footer nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.18em}
+footer nav a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 @media (max-width:980px){ .layout{grid-template-columns:minmax(0,1fr)} aside.side{position:static} .cards{grid-template-columns:repeat(2,minmax(0,1fr))} }
 @media (max-width:640px){ .cards,.ext{grid-template-columns:minmax(0,1fr)} body{font-size:16px} }
 @media print{ .bar,.side,.cta,footer,.lang{display:none} body{background:#fff} }
