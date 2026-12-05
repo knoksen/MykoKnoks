@@ -4,8 +4,8 @@
  "seo_title": "Living Mycelium Composites: Why Particle Size Matters",
  "description": "A 2026 Strathclyde study links nutrient microstructure to the strength of living mycelium composites. What it shows, its limits and what to test next.",
  "dek": "Researchers in Glasgow grew fungi through wood chips with six food-industry additives and found that the surface the hyphae can reach tracked strength better than the nutrients' total surface. Grinding one additive raised strength by about 28 %.",
- "date": "2026-12-10",
- "updated": "2026-12-10",
+ "date": "2026-12-05",
+ "updated": "2026-12-05",
  "minutes": 8,
  "tags": [
   "Mycelium composites",
