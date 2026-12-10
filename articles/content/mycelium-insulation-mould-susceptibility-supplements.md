@@ -4,8 +4,8 @@
  "seo_title": "Mycelium Insulation and Mould: What a 2026 Test Shows",
  "description": "A 2026 Bath study tested mould growth on mycelium insulation with and without nutrient supplements. What it shows, its limits and what it means for Nordic use.",
  "dek": "Researchers at the University of Bath expected that the flour and wheat bran used to speed up fungal growth would make mycelium insulation more prone to mould. It did not. But every formulation still grew mould after four weeks at 90 % relative humidity.",
- "date": "2026-12-13",
- "updated": "2026-12-13",
+ "date": "2026-12-10",
+ "updated": "2026-12-10",
  "minutes": 9,
  "tags": [
   "Mycelium composites",
@@ -49,6 +49,11 @@ All results are from small laboratory specimens [1]:
 - **Substrate mattered for heat and water, not clearly for mould.** Thermal conductivity ranged from 0.033 W/m·K for unsupplemented straw composites to 0.055 W/m·K for beech with 20 % flour, and rose closely with density (correlation coefficient 0.979). Straw composites took up the most mass during exposure, on average about 56 %, against about 29 % for beech. Substrate type did not have a statistically significant effect on mould coverage or visual rating.
 - **Moderate supplement sped up growth.** In the smallest dishes, 10 % supplement gave the fastest growth. At 20 % the effect was more variable, and in larger dishes the overall effect of supplement level was not significant.
 
+<figure class="hero-img">
+<img src="/articles/images/mycelium-mould-ratings-grid.svg" width="1200" height="675" loading="lazy" alt="Grid of all 60 inoculated specimens, four per formulation, coloured by EN 17886 mould rating: 40 rated 3, 11 rated 2, 9 rated 1 and none rated 0. Ratings of 1 cluster in the 20 per cent flour formulations.">
+<figcaption>All 60 inoculated specimens by EN 17886 rating after 28 days at 90 % RH and 25 °C. Data from the study's supplementary table of ordinal ratings [1].</figcaption>
+</figure>
+
 The authors suggest several possible reasons why more supplement meant less mould: the faster-growing fungus may have used up the easily available nutrients before drying, a denser outer layer of mycelium may have made the surface harder for mould to reach or wet, and some of the fungus may have survived drying and competed with the mould. They state clearly that these mechanisms were not tested and remain speculative [1].
 
 ## What the study does not show
@@ -67,6 +72,11 @@ There is also a regulatory distinction to keep in mind. EN 17886:2023 has been a
 ## Why this matters in a Nordic building
 
 In Norway, the regulation already sets the frame. TEK17 § 13-9 requires that groundwater, surface water, precipitation, water from use and air humidity must not penetrate and cause moisture damage, mould growth or other hygienic problems [3]. The Norwegian Building Authority's guidance adds that moisture design includes obtaining critical moisture levels for materials with respect to microbial growth, and that moisture-sensitive products must be kept dry during storage, transport and construction [4].
+
+<figure class="hero-img">
+<img src="/articles/images/mycelium-mould-wall-moisture-risks.svg" width="1200" height="675" loading="lazy" alt="Section through a timber-frame wall with bio-based insulation, marking four places where high humidity can occur locally: a leak at a junction, interstitial condensation, flooding and a poorly ventilated indoor space.">
+<figcaption>Places where conditions close to the test climate can occur locally, as listed by the study's authors [1]. Schematic, not a design detail.</figcaption>
+</figure>
 
 For mycelium insulation, that guidance raises a practical problem. Designers working with timber can draw on decades of data on when wood begins to grow mould, including the mathematical model of mould growth on wooden material developed at VTT in Finland, which relates mould development to temperature, relative humidity and exposure time [5]. No comparable body of data yet exists for mycelium composites. The Bath study adds one point to that picture: at 90 % relative humidity and 25 °C, held for four weeks, these materials grew mould. It does not say at what lower humidity, or after how long, growth would begin.
 

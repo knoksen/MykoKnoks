@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Section through a timber-frame wall with bio-based insulation between the outdoor cladding and the indoor lining. Four marked places show where the high humidity used in the test can occur locally: a leak at a window junction, interstitial condensation inside the insulation, water from flooding at the base, and a poorly ventilated space indoors. A note states the TEK17 section 13-9 requirement that moisture must not cause damage or mould growth.">
+<title>Where a wall can get as damp as the test: local moisture risks for bio-based insulation</title>
+<rect width="1200" height="675" fill="#FAF8F3"/>
+<rect y="560" width="1200" height="115" fill="#E8ECDF"/>
+<line x1="0" y1="560" x2="1200" y2="560" stroke="#D5DACC" stroke-width="2"/>
+
+<g font-family="IBM Plex Mono, monospace" font-size="17" fill="#14332E" text-anchor="middle">
+  <text x="250" y="62">OUTDOORS</text>
+  <text x="560" y="62">WALL SECTION</text>
+  <text x="880" y="62">INDOORS</text>
+</g>
+
+<!-- ground -->
+<rect x="80" y="500" width="1000" height="40" fill="#E8ECDF" stroke="#14332E" stroke-width="1.5"/>
+<!-- foundation -->
+<rect x="440" y="470" width="250" height="70" fill="#D5DACC" stroke="#14332E" stroke-width="2"/>
+
+<!-- cladding (outer) -->
+<rect x="440" y="90" width="22" height="380" fill="#F2E3D8" stroke="#14332E" stroke-width="2"/>
+<g stroke="#14332E" stroke-width="1"><line x1="440" y1="150" x2="462" y2="150"/><line x1="440" y1="215" x2="462" y2="215"/><line x1="440" y1="280" x2="462" y2="280"/><line x1="440" y1="345" x2="462" y2="345"/><line x1="440" y1="410" x2="462" y2="410"/></g>
+<!-- air gap -->
+<rect x="462" y="90" width="14" height="380" fill="#FAF8F3" stroke="#D5DACC" stroke-width="1"/>
+<!-- wind barrier -->
+<rect x="476" y="90" width="8" height="380" fill="#3F7A55" stroke="#14332E" stroke-width="1"/>
+<!-- insulation -->
+<rect x="484" y="90" width="150" height="380" fill="#B5CBA0" stroke="#14332E" stroke-width="2"/>
+<g fill="none" stroke="#3F7A55" stroke-width="1.6" stroke-linecap="round">
+  <path d="M495 120 q30 -14 60 4 t70 -4"/><path d="M495 170 q30 14 60 -4 t70 4"/><path d="M495 230 q30 -14 60 4 t70 -4"/>
+  <path d="M495 300 q30 14 60 -4 t70 4"/><path d="M495 360 q30 -14 60 4 t70 -4"/><path d="M495 420 q30 14 60 -4 t70 4"/>
+</g>
+<!-- vapour barrier -->
+<rect x="634" y="90" width="6" height="380" fill="#14332E"/>
+<!-- inner lining -->
+<rect x="640" y="90" width="22" height="380" fill="#F2E3D8" stroke="#14332E" stroke-width="2"/>
+
+<!-- joint in cladding -->
+<rect x="440" y="192" width="22" height="6" fill="#14332E"/>
+
+<g font-family="IBM Plex Mono, monospace" font-size="13" fill="#14332E">
+  <text x="559" y="458" text-anchor="middle">insulation</text>
+</g>
+
+<!-- rain outdoors -->
+<g stroke="#3F7A55" stroke-width="2" stroke-linecap="round">
+  <line x1="150" y1="110" x2="138" y2="140"/><line x1="200" y1="100" x2="188" y2="130"/><line x1="260" y1="115" x2="248" y2="145"/><line x1="320" y1="100" x2="308" y2="130"/><line x1="370" y1="118" x2="358" y2="148"/>
+  <line x1="170" y1="170" x2="158" y2="200"/><line x1="290" y1="175" x2="278" y2="205"/>
+</g>
+
+<!-- marker 1: leak at window junction -->
+<circle cx="430" cy="195" r="20" fill="#A6481F" stroke="#14332E" stroke-width="2"/>
+<text x="430" y="201" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="17" fill="#FAF8F3">1</text>
+<path d="M452 205 q20 30 40 30" fill="none" stroke="#A6481F" stroke-width="2.5" stroke-dasharray="5 4"/>
+
+<!-- marker 2: interstitial condensation -->
+<circle cx="560" cy="320" r="20" fill="#A6481F" stroke="#14332E" stroke-width="2"/>
+<text x="560" y="326" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="17" fill="#FAF8F3">2</text>
+<g fill="#FAF8F3" stroke="#14332E" stroke-width="1"><circle cx="600" cy="300" r="4"/><circle cx="612" cy="320" r="3"/><circle cx="598" cy="340" r="4"/></g>
+
+<!-- marker 3: flooding at base -->
+<rect x="80" y="478" width="360" height="22" fill="#B5CBA0" fill-opacity="0.7" stroke="#3F7A55" stroke-width="1.5"/>
+<circle cx="300" cy="450" r="20" fill="#A6481F" stroke="#14332E" stroke-width="2"/>
+<text x="300" y="456" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="17" fill="#FAF8F3">3</text>
+
+<!-- marker 4: poorly ventilated indoor space -->
+<rect x="760" y="300" width="240" height="170" fill="none" stroke="#14332E" stroke-width="2" stroke-dasharray="7 6"/>
+<g fill="#B5CBA0" stroke="#14332E" stroke-width="1"><path d="M800 350 q6 10 0 14 q-6 -4 0 -14z"/><path d="M860 335 q6 10 0 14 q-6 -4 0 -14z"/><path d="M930 360 q6 10 0 14 q-6 -4 0 -14z"/><path d="M830 400 q6 10 0 14 q-6 -4 0 -14z"/><path d="M950 410 q6 10 0 14 q-6 -4 0 -14z"/></g>
+<circle cx="880" cy="440" r="20" fill="#A6481F" stroke="#14332E" stroke-width="2"/>
+<text x="880" y="446" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="17" fill="#FAF8F3">4</text>
+
+<!-- legend right top -->
+<g font-family="IBM Plex Mono, monospace" font-size="16" fill="#14332E">
+  <text x="760" y="130">1  leak at a junction</text>
+  <text x="760" y="165">2  interstitial condensation</text>
+  <text x="760" y="200">3  flooding</text>
+  <text x="760" y="235">4  poor ventilation</text>
+</g>
+
+<g font-family="IBM Plex Mono, monospace" text-anchor="middle">
+  <text x="600" y="603" font-size="19" fill="#14332E">The test climate (90 % RH, 25 °C, 4 weeks) is rare indoors, but can occur locally.</text>
+  <text x="600" y="633" font-size="15" fill="#3F7A55">TEK17 § 13-9: moisture shall not cause damage, mould growth or other hygienic problems</text>
+</g>
+</svg>
