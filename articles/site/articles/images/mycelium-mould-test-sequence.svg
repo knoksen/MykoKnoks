@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Test sequence for mycelium insulation: discs grown on sawdust, hemp shiv or straw with 0, 10 or 20 per cent supplement are dried at 50 degrees, sprayed with mould spores and held 28 days at 90 per cent relative humidity and 25 degrees. Mean mould coverage falls from about 25 per cent without supplement to about 10 per cent at 20 per cent supplement, but every formulation grows some mould">
+<title>Less mould with more supplement, but none mould-free: a four-week humidity test of mycelium insulation</title>
+<rect width="1200" height="675" fill="#FAF8F3"/>
+<rect y="560" width="1200" height="115" fill="#E8ECDF"/>
+<line x1="0" y1="560" x2="1200" y2="560" stroke="#D5DACC" stroke-width="2"/>
+
+<!-- step numbers and labels -->
+<g font-family="IBM Plex Mono, monospace" font-size="19" fill="#14332E" text-anchor="middle">
+  <text x="150" y="70">1 GROW</text>
+  <text x="420" y="70">2 DRY</text>
+  <text x="690" y="70">3 EXPOSE</text>
+  <text x="985" y="70">4 RATE</text>
+</g>
+
+<!-- ===== Panel 1: three discs, residue + supplement ===== -->
+<g stroke="#14332E" stroke-width="2">
+  <!-- disc A sawdust -->
+  <ellipse cx="150" cy="150" rx="88" ry="30" fill="#F2E3D8"/>
+  <!-- disc B hemp -->
+  <ellipse cx="150" cy="265" rx="88" ry="30" fill="#F2E3D8"/>
+  <!-- disc C straw -->
+  <ellipse cx="150" cy="380" rx="88" ry="30" fill="#F2E3D8"/>
+</g>
+<!-- sawdust dots -->
+<g fill="#A6481F">
+  <circle cx="110" cy="145" r="2.5"/><circle cx="130" cy="158" r="2.5"/><circle cx="150" cy="140" r="2.5"/><circle cx="172" cy="156" r="2.5"/><circle cx="195" cy="146" r="2.5"/><circle cx="90" cy="152" r="2.5"/><circle cx="210" cy="155" r="2.5"/>
+</g>
+<!-- hemp shiv rectangles -->
+<g fill="none" stroke="#A6481F" stroke-width="2">
+  <rect x="100" y="256" width="20" height="7"/><rect x="138" y="268" width="20" height="7" transform="rotate(-15 148 271)"/><rect x="176" y="254" width="20" height="7" transform="rotate(12 186 257)"/><rect x="200" y="268" width="16" height="6"/>
+</g>
+<!-- straw lines -->
+<g stroke="#A6481F" stroke-width="2.5" stroke-linecap="round">
+  <line x1="92" y1="375" x2="150" y2="368"/><line x1="120" y1="390" x2="185" y2="382"/><line x1="160" y1="370" x2="215" y2="378"/>
+</g>
+<!-- mycelium threads on each disc -->
+<g fill="none" stroke="#3F7A55" stroke-width="1.8" stroke-linecap="round">
+  <path d="M80 148 Q120 128 160 150 T225 146"/><path d="M100 160 Q150 172 205 158"/>
+  <path d="M80 262 Q120 245 160 266 T224 262"/><path d="M98 276 Q150 288 206 273"/>
+  <path d="M80 378 Q120 360 160 381 T224 377"/><path d="M98 391 Q150 403 206 388"/>
+</g>
+<g font-family="IBM Plex Mono, monospace" font-size="15" fill="#14332E" text-anchor="middle">
+  <text x="150" y="203">beech sawdust</text>
+  <text x="150" y="318">hemp shiv</text>
+  <text x="150" y="433">wheat straw</text>
+  <text x="150" y="480" fill="#3F7A55">+ 0, 10 or 20 %</text>
+  <text x="150" y="502" fill="#3F7A55">flour or bran</text>
+</g>
+
+<!-- arrow 1 -> 2 -->
+<g stroke="#14332E" stroke-width="2" fill="none">
+  <line x1="262" y1="280" x2="322" y2="280"/><path d="M312 270 L324 280 L312 290" stroke-linejoin="round"/>
+</g>
+
+<!-- ===== Panel 2: oven ===== -->
+<rect x="345" y="170" width="150" height="190" rx="6" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/>
+<rect x="362" y="190" width="116" height="120" fill="#F2E3D8" stroke="#14332E" stroke-width="1.5"/>
+<ellipse cx="420" cy="262" rx="44" ry="13" fill="#B5CBA0" stroke="#14332E" stroke-width="1.5"/>
+<g fill="none" stroke="#A6481F" stroke-width="2" stroke-linecap="round">
+  <path d="M395 240 q6 -10 0 -20 q-6 -10 0 -20"/><path d="M420 240 q6 -10 0 -20 q-6 -10 0 -20"/><path d="M445 240 q6 -10 0 -20 q-6 -10 0 -20"/>
+</g>
+<circle cx="380" cy="335" r="7" fill="none" stroke="#14332E" stroke-width="1.5"/><circle cx="405" cy="335" r="7" fill="none" stroke="#14332E" stroke-width="1.5"/>
+<g font-family="IBM Plex Mono, monospace" font-size="15" fill="#14332E" text-anchor="middle">
+  <text x="420" y="400">50 °C, 48 h</text>
+  <text x="420" y="422">growth stopped</text>
+</g>
+
+<!-- arrow 2 -> 3 -->
+<g stroke="#14332E" stroke-width="2" fill="none">
+  <line x1="512" y1="280" x2="572" y2="280"/><path d="M562 270 L574 280 L562 290" stroke-linejoin="round"/>
+</g>
+
+<!-- ===== Panel 3: climatic chamber with spores ===== -->
+<rect x="595" y="150" width="190" height="230" rx="8" fill="#E8ECDF" stroke="#14332E" stroke-width="2"/>
+<rect x="612" y="168" width="156" height="170" fill="#FAF8F3" stroke="#14332E" stroke-width="1.5"/>
+<!-- water droplets -->
+<g fill="#B5CBA0" stroke="#14332E" stroke-width="1.2">
+  <path d="M640 190 q6 10 0 14 q-6 -4 0 -14z"/><path d="M740 196 q6 10 0 14 q-6 -4 0 -14z"/><path d="M700 182 q6 10 0 14 q-6 -4 0 -14z"/><path d="M660 225 q6 10 0 14 q-6 -4 0 -14z"/><path d="M728 238 q6 10 0 14 q-6 -4 0 -14z"/>
+</g>
+<!-- spores falling -->
+<g fill="#A6481F">
+  <circle cx="650" cy="262" r="3"/><circle cx="672" cy="250" r="3"/><circle cx="694" cy="268" r="3"/><circle cx="716" cy="252" r="3"/><circle cx="738" cy="266" r="3"/><circle cx="684" cy="285" r="3"/><circle cx="708" cy="288" r="3"/>
+</g>
+<ellipse cx="690" cy="312" rx="56" ry="14" fill="#B5CBA0" stroke="#14332E" stroke-width="1.5"/>
+<g font-family="IBM Plex Mono, monospace" font-size="15" fill="#14332E" text-anchor="middle">
+  <text x="690" y="362">6 test moulds</text>
+  <text x="690" y="410">90 % RH · 25 °C</text>
+  <text x="690" y="432">28 days</text>
+</g>
+
+<!-- arrow 3 -> 4 -->
+<g stroke="#14332E" stroke-width="2" fill="none">
+  <line x1="798" y1="280" x2="836" y2="280"/><path d="M826 270 L838 280 L826 290" stroke-linejoin="round"/>
+</g>
+
+<!-- ===== Panel 4: bar chart of mean mould coverage ===== -->
+<!-- axis: 0% at y=420, 30% at y=150 => 9 px per % -->
+<line x1="880" y1="420" x2="1120" y2="420" stroke="#14332E" stroke-width="2"/>
+<line x1="880" y1="150" x2="880" y2="420" stroke="#D5DACC" stroke-width="1.5"/>
+<text x="872" y="150" font-family="IBM Plex Mono, monospace" font-size="13" fill="#14332E" text-anchor="end">%</text>
+<line x1="880" y1="240" x2="1120" y2="240" stroke="#D5DACC" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="880" y1="330" x2="1120" y2="330" stroke="#D5DACC" stroke-width="1" stroke-dasharray="4 4"/>
+<!-- bars: 25.2 -> 227px, 16.9 -> 152px, 10.2 -> 92px -->
+<rect x="905" y="193" width="52" height="227" fill="#A6481F" stroke="#14332E" stroke-width="1.5"/>
+<rect x="975" y="268" width="52" height="152" fill="#A6481F" stroke="#14332E" stroke-width="1.5" fill-opacity="0.75"/>
+<rect x="1045" y="328" width="52" height="92" fill="#A6481F" stroke="#14332E" stroke-width="1.5" fill-opacity="0.55"/>
+<g font-family="IBM Plex Mono, monospace" font-size="15" fill="#14332E" text-anchor="middle">
+  <text x="931" y="183">~25 %</text>
+  <text x="1001" y="258">~17 %</text>
+  <text x="1071" y="318">~10 %</text>
+  <text x="931" y="444">0 %</text>
+  <text x="1001" y="444">10 %</text>
+  <text x="1071" y="444">20 %</text>
+  <text x="1001" y="470">supplement</text>
+  <text x="1001" y="502">mean mould cover</text>
+</g>
+<g font-family="IBM Plex Mono, monospace" font-size="13" fill="#14332E" text-anchor="end">
+  <text x="872" y="244">20</text><text x="872" y="334">10</text><text x="872" y="424">0</text>
+</g>
+
+<!-- bottom band message -->
+<g font-family="IBM Plex Mono, monospace" text-anchor="middle">
+  <text x="600" y="603" font-size="20" fill="#14332E">More supplement, less mould. No formulation stayed mould-free.</text>
+  <text x="600" y="633" font-size="15" fill="#3F7A55">Laboratory specimens, 4 per formulation · modified EN 17886:2023 test</text>
+</g>
+</svg>
