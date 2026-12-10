@@ -76,7 +76,7 @@ The same research group reviewed mould testing of bio-based insulation earlier i
 
 This section is our assessment, not a finding of the study.
 
-The most useful result for Nordic material research is not that supplements are safe. It is that mould resistance has to be measured for each combination of fungus, residue and supplement, and that a good thermal result says nothing about it. The study's strongest formulation, beech sawdust with 20 % flour, is also the densest and the worst insulator of those tested, which shows how quickly the trade-offs appear.
+The most useful result for Nordic material research is not that supplements are safe. It is that mould resistance has to be measured for each combination of fungus, residue and supplement, and that a good thermal result says nothing about it. The formulation with the least mould, beech sawdust with 20 % flour, is also the densest and the worst insulator of those tested, which shows how quickly the trade-offs appear.
 
 Open questions we see for MykoKnoks are:
 
