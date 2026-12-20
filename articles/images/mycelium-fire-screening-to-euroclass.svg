@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Left: a laboratory flame screening test with a mycelium insulation specimen held above a gas burner and a cotton indicator on top, and bars for time to endpoint: silica 720 seconds, block-grown 1020 seconds, mould-grown control 1200 seconds, sheep wool more than 2100 seconds without reaching an endpoint. Right: the Euroclass ladder for reaction to fire from F to A1, with the standard tests each class needs: small flame test for E, single burning item test for D, C and B, and non-combustibility or heat of combustion tests for A2 and A1. The TEK17 default requirement for insulation is marked at A2-s1,d0. An arrow between the two halves is marked as not convertible.">
+<title>A flame screening test ranks mycelium formulations, but a Euroclass needs the standard tests</title>
+<rect width="1200" height="675" fill="#FAF8F3"/>
+<rect y="580" width="1200" height="95" fill="#E8ECDF"/>
+<line x1="0" y1="580" x2="1200" y2="580" stroke="#D5DACC" stroke-width="2"/>
+
+<!-- headings -->
+<text x="300" y="62" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="20" fill="#14332E">SCREENING TEST [1]</text>
+<text x="900" y="62" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="20" fill="#14332E">REACTION-TO-FIRE CLASS</text>
+<line x1="600" y1="40" x2="600" y2="560" stroke="#D5DACC" stroke-width="2" stroke-dasharray="6 8"/>
+
+<!-- test rig -->
+<g stroke="#14332E" stroke-width="2" fill="none">
+  <!-- stand -->
+  <line x1="70" y1="330" x2="70" y2="140"/>
+  <line x1="70" y1="160" x2="130" y2="160"/>
+  <line x1="50" y1="330" x2="190" y2="330"/>
+</g>
+<!-- specimen -->
+<rect x="100" y="150" width="100" height="28" fill="#F2E3D8" stroke="#14332E" stroke-width="2"/>
+<g stroke="#3F7A55" stroke-width="1.5" fill="none">
+  <path d="M106 166 q10 -8 20 0 t20 0 t20 0 t20 0 t8 -4"/>
+  <path d="M108 172 q12 -6 24 0 t24 0 t24 0 t14 -2"/>
+</g>
+<!-- cotton indicator -->
+<path d="M132 150 q-6 -14 8 -16 q6 -10 16 -2 q12 -2 10 12 z" fill="#FFFFFF" stroke="#14332E" stroke-width="1.5"/>
+<!-- flame -->
+<path d="M150 180 q-26 40 -10 70 q-2 -24 10 -34 q2 22 16 32 q12 -30 -16 -68 z" fill="#A6481F" stroke="#14332E" stroke-width="1.5"/>
+<path d="M150 214 q-8 18 0 32 q8 -14 0 -32 z" fill="#F2E3D8"/>
+<!-- burner -->
+<rect x="136" y="252" width="28" height="60" fill="#E8ECDF" stroke="#14332E" stroke-width="2"/>
+<rect x="128" y="312" width="44" height="18" fill="#E8ECDF" stroke="#14332E" stroke-width="2"/>
+<text x="215" y="160" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">cotton = indicator</text>
+<text x="215" y="182" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">specimen 5–7 cm</text>
+<text x="215" y="204" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">above flame</text>
+<text x="215" y="238" font-family="IBM Plex Mono, monospace" font-size="14" fill="#A6481F">flame &gt; 660 °C</text>
+<text x="215" y="272" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">2–4 specimens</text>
+<text x="215" y="294" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">per group</text>
+
+<!-- bars: scale 0..2100 s over 340 px, x0=180 -->
+<text x="40" y="378" font-family="IBM Plex Mono, monospace" font-size="15" fill="#14332E">TIME TO ENDPOINT (s)</text>
+<g font-family="IBM Plex Mono, monospace" font-size="15" fill="#14332E">
+  <text x="40" y="418">silica</text>
+  <rect x="180" y="402" width="117" height="22" fill="#B5CBA0" stroke="#14332E" stroke-width="1.5"/>
+  <text x="306" y="419">720</text>
+
+  <text x="40" y="460">block</text>
+  <rect x="180" y="444" width="165" height="22" fill="#B5CBA0" stroke="#14332E" stroke-width="1.5"/>
+  <text x="354" y="461">1020</text>
+
+  <text x="40" y="502">control</text>
+  <rect x="180" y="486" width="194" height="22" fill="#B5CBA0" stroke="#14332E" stroke-width="1.5"/>
+  <text x="383" y="503">1200</text>
+
+  <text x="40" y="544">wool</text>
+  <rect x="180" y="528" width="340" height="22" fill="#3F7A55" stroke="#14332E" stroke-width="1.5"/>
+  <path d="M520 528 l16 11 l-16 11" fill="none" stroke="#14332E" stroke-width="2"/>
+  <text x="440" y="522" font-size="13">&gt; 2100, no end</text>
+</g>
+
+<!-- not convertible arrow -->
+<g>
+  <line x1="545" y1="300" x2="650" y2="300" stroke="#A6481F" stroke-width="2.5"/>
+  <path d="M640 290 l12 10 l-12 10" fill="none" stroke="#A6481F" stroke-width="2.5"/>
+  <line x1="583" y1="282" x2="613" y2="318" stroke="#A6481F" stroke-width="3"/>
+  <line x1="613" y1="282" x2="583" y2="318" stroke="#A6481F" stroke-width="3"/>
+  <text x="598" y="345" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#A6481F">not</text>
+  <text x="598" y="362" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#A6481F">convertible</text>
+</g>
+
+<!-- Euroclass ladder: steps from F (bottom) to A1 (top) -->
+<g font-family="IBM Plex Mono, monospace" font-size="18" fill="#14332E" stroke="#14332E" stroke-width="2">
+  <rect x="680" y="500" width="90" height="50" fill="#FAF8F3"/>
+  <rect x="680" y="440" width="90" height="56" fill="#F2E3D8"/>
+  <rect x="680" y="380" width="90" height="56" fill="#E8ECDF"/>
+  <rect x="680" y="320" width="90" height="56" fill="#E8ECDF"/>
+  <rect x="680" y="260" width="90" height="56" fill="#E8ECDF"/>
+  <rect x="680" y="160" width="90" height="96" fill="#B5CBA0"/>
+  <rect x="680" y="96" width="90" height="60" fill="#3F7A55"/>
+</g>
+<g font-family="IBM Plex Mono, monospace" font-size="20" fill="#14332E" text-anchor="middle">
+  <text x="725" y="532">F</text>
+  <text x="725" y="475">E</text>
+  <text x="725" y="415">D</text>
+  <text x="725" y="355">C</text>
+  <text x="725" y="295">B</text>
+  <text x="725" y="215">A2</text>
+  <text x="725" y="133" fill="#FAF8F3">A1</text>
+</g>
+<!-- test brackets -->
+<g font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">
+  <text x="790" y="530">no requirement</text>
+  <line x1="782" y1="444" x2="782" y2="494" stroke="#14332E" stroke-width="1.5"/>
+  <text x="790" y="466">small flame</text>
+  <text x="790" y="484">EN ISO 11925-2</text>
+  <line x1="935" y1="262" x2="935" y2="436" stroke="#14332E" stroke-width="1.5"/>
+  <text x="790" y="336">+ single burning</text>
+  <text x="790" y="354">item (SBI)</text>
+  <text x="790" y="372">EN 13823</text>
+  <text x="950" y="340">heat release,</text>
+  <text x="950" y="358">smoke s1–s3,</text>
+  <text x="950" y="376">droplets d0–d2</text>
+  <text x="790" y="120">+ non-combustibility</text>
+  <text x="790" y="138">EN ISO 1182 or</text>
+  <text x="790" y="156">EN ISO 1716</text>
+</g>
+<!-- TEK17 marker -->
+<g>
+  <line x1="772" y1="208" x2="955" y2="208" stroke="#A6481F" stroke-width="2.5" stroke-dasharray="10 6"/>
+  <rect x="955" y="176" width="200" height="56" rx="4" fill="#FAF8F3" stroke="#A6481F" stroke-width="2"/>
+  <text x="1055" y="200" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#A6481F">TEK17 default for</text>
+  <text x="1055" y="220" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#A6481F">insulation A2-s1,d0</text>
+</g>
+
+<!-- footer band -->
+<text x="300" y="625" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="15" fill="#14332E">ranks formulations in the lab</text>
+<text x="900" y="625" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="15" fill="#14332E">decides where a product may be used</text>
+</svg>
