@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Left: a small mycelium-husk core, 1.1 to 1.3 cm thick, closes the end of an impedance tube and is struck head-on by sound. Absorption stays near zero below 800 Hz and reaches 0.48 at 1250 Hz and 0.49 at 1600 Hz, while a commercial 2.5 cm stone wool panel is at 0.85 at 500 Hz, 0.95 at 1000 Hz and 1.0 at 2000 and 4000 Hz. Right: the 2.5 cm, 1 square metre panel used in the life cycle assessment, with bars for global warming of 3.3 against 6.5 kg CO2-eq per square metre, and freshwater eutrophication about three times higher for the mycelium panel. Along the bottom, the steps not yet taken: reverberation room test to ISO 354, single-number rating to EN ISO 11654, fire class, and an EPD to EN 15804.">
+<title>Mycelium acoustic panel: tube samples and LCA panel are different products, with documentation steps still missing</title>
+<rect width="1200" height="675" fill="#FAF8F3"/>
+<rect y="540" width="1200" height="135" fill="#E8ECDF"/>
+<line x1="0" y1="540" x2="1200" y2="540" stroke="#D5DACC" stroke-width="2"/>
+
+<text x="300" y="60" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="20" fill="#14332E">TESTED: 1.1–1.3 CM CORES [1]</text>
+<text x="900" y="60" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="20" fill="#14332E">MODELLED: 2.5 CM PANEL, 1 M² [1]</text>
+<line x1="600" y1="40" x2="600" y2="520" stroke="#D5DACC" stroke-width="2" stroke-dasharray="6 8"/>
+
+<!-- impedance tube -->
+<rect x="60" y="100" width="300" height="56" fill="#FFFFFF" stroke="#14332E" stroke-width="2"/>
+<rect x="360" y="96" width="22" height="64" fill="#F2E3D8" stroke="#14332E" stroke-width="2"/>
+<g stroke="#3F7A55" stroke-width="1.5" fill="none">
+  <path d="M364 104 q6 6 0 12 t0 12 t0 12 t0 12 t0 4"/>
+  <path d="M372 102 q5 7 0 14 t0 14 t0 14 t0 10"/>
+</g>
+<rect x="382" y="92" width="14" height="72" fill="#14332E"/>
+<g stroke="#A6481F" stroke-width="2" fill="none">
+  <path d="M120 116 q8 12 0 24"/><path d="M140 112 q10 16 0 32"/><path d="M160 108 q12 20 0 40"/>
+</g>
+<path d="M200 128 h130" stroke="#A6481F" stroke-width="2"/>
+<path d="M330 128 l-10 -6 v12 z" fill="#A6481F"/>
+<circle cx="240" cy="100" r="6" fill="#14332E"/><circle cx="300" cy="100" r="6" fill="#14332E"/>
+<text x="60" y="186" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">impedance tube, ISO 10534-2 [2]</text>
+<text x="60" y="206" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">sound at normal incidence, 30 mm core</text>
+
+<!-- absorption chart: x 90..540 for 160..5000 Hz (log), y 470 (0) .. 250 (1.0) -->
+<g font-family="IBM Plex Mono, monospace" font-size="13" fill="#14332E">
+  <line x1="90" y1="470" x2="545" y2="470" stroke="#14332E" stroke-width="2"/>
+  <line x1="90" y1="470" x2="90" y2="245" stroke="#14332E" stroke-width="2"/>
+  <line x1="90" y1="250" x2="545" y2="250" stroke="#D5DACC" stroke-width="1.5"/>
+  <line x1="90" y1="360" x2="545" y2="360" stroke="#D5DACC" stroke-width="1.5"/>
+  <text x="80" y="474" text-anchor="end">0</text>
+  <text x="80" y="364" text-anchor="end">0.5</text>
+  <text x="80" y="254" text-anchor="end">1.0</text>
+  <text x="90" y="492" text-anchor="middle">160</text>
+  <text x="300" y="492" text-anchor="middle">800</text>
+  <text x="420" y="492" text-anchor="middle">2000</text>
+  <text x="535" y="492" text-anchor="middle">5000 Hz</text>
+  <text x="96" y="238">absorption coefficient</text>
+</g>
+<!-- low-frequency band shading -->
+<rect x="92" y="252" width="208" height="216" fill="#F2E3D8" opacity="0.6"/>
+<text x="165" y="440" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#A6481F">≈ 0 below 800 Hz</text>
+<!-- stone wool reference -->
+<path d="M239 283 L330 261 L420 250 L511 250" fill="none" stroke="#14332E" stroke-width="2" stroke-dasharray="7 6"/>
+<g fill="#14332E"><circle cx="239" cy="283" r="4"/><circle cx="330" cy="261" r="4"/><circle cx="420" cy="250" r="4"/><circle cx="511" cy="250" r="4"/></g>
+<text x="380" y="238" font-family="IBM Plex Mono, monospace" font-size="13" fill="#14332E">stone wool 2.5 cm</text>
+<!-- mycelium best mix -->
+<path d="M92 467 L300 467" fill="none" stroke="#3F7A55" stroke-width="3"/>
+<g fill="#3F7A55"><circle cx="359" cy="364" r="5"/><circle cx="391" cy="362" r="5"/></g>
+<text x="400" y="352" font-family="IBM Plex Mono, monospace" font-size="13" fill="#3F7A55">0.49 @ 1600 Hz</text>
+<text x="400" y="390" font-family="IBM Plex Mono, monospace" font-size="13" fill="#3F7A55">wheat husk, 1.3 cm</text>
+<text x="400" y="410" font-family="IBM Plex Mono, monospace" font-size="12" fill="#14332E">points stated in text only</text>
+
+<!-- right: panel -->
+<g>
+  <path d="M680 120 L860 120 L900 96 L720 96 Z" fill="#B5CBA0" stroke="#14332E" stroke-width="2"/>
+  <rect x="680" y="120" width="180" height="22" fill="#F2E3D8" stroke="#14332E" stroke-width="2"/>
+  <path d="M860 120 L900 96 L900 118 L860 142 Z" fill="#E8ECDF" stroke="#14332E" stroke-width="2"/>
+  <text x="920" y="112" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">100 × 100 × 2.5 cm</text>
+  <text x="920" y="134" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">3.35 kg, 60 years</text>
+  <text x="680" y="178" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">LCA: ecoinvent 3.3, ReCiPe</text>
+  <text x="680" y="198" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">vs. stone wool from its EPD</text>
+</g>
+
+<!-- bars GWP: scale 6.53 -> 260 px -->
+<g font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">
+  <text x="680" y="246">Global warming, kg CO₂-eq/m²</text>
+  <rect x="680" y="258" width="130" height="30" fill="#3F7A55"/>
+  <text x="820" y="279">3.27 mycelium</text>
+  <rect x="680" y="296" width="260" height="30" fill="#D5DACC" stroke="#14332E" stroke-width="1.5"/>
+  <text x="950" y="317">6.53 stone wool</text>
+
+  <text x="680" y="376">Freshwater eutrophication</text>
+  <rect x="680" y="388" width="260" height="30" fill="#A6481F"/>
+  <text x="950" y="409">≈ 3.2 × mycelium</text>
+  <rect x="680" y="426" width="81" height="30" fill="#D5DACC" stroke="#14332E" stroke-width="1.5"/>
+  <text x="771" y="447">1 × stone wool</text>
+  <text x="680" y="488" fill="#14332E">hotspots: heat treatment and drying</text>
+  <text x="680" y="508" fill="#14332E">electricity; fertiliser in husk crops</text>
+</g>
+
+<!-- missing steps -->
+<text x="600" y="572" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" fill="#A6481F">NOT YET DONE ON ONE PRODUCT</text>
+<g font-family="IBM Plex Mono, monospace" font-size="15" fill="#14332E" text-anchor="middle">
+  <rect x="70" y="590" width="240" height="44" rx="6" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/>
+  <text x="190" y="618">ISO 354 room test</text>
+  <rect x="340" y="590" width="240" height="44" rx="6" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/>
+  <text x="460" y="618">αw + class, ISO 11654</text>
+  <rect x="610" y="590" width="240" height="44" rx="6" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/>
+  <text x="730" y="618">Euroclass (TEK17 11-9)</text>
+  <rect x="880" y="590" width="240" height="44" rx="6" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/>
+  <text x="1000" y="618">EPD to EN 15804</text>
+</g>
+<g stroke="#14332E" stroke-width="2"><line x1="310" y1="612" x2="340" y2="612"/><line x1="580" y1="612" x2="610" y2="612"/><line x1="850" y1="612" x2="880" y2="612"/></g>
+</svg>
