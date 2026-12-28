@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Left: a small mycelium-husk core, 1.1 to 1.3 cm thick, closes the end of an impedance tube and is struck head-on by sound. Absorption stays near zero below 800 Hz and reaches 0.48 at 1250 Hz and 0.49 at 1600 Hz, while a commercial 2.5 cm stone wool panel is at 0.85 at 500 Hz, 0.95 at 1000 Hz and 1.0 at 2000 and 4000 Hz. Right: the 2.5 cm, 1 square metre panel used in the life cycle assessment, with bars for global warming of 3.3 against 6.5 kg CO2-eq per square metre, and freshwater eutrophication about three times higher for the mycelium panel. Along the bottom, the steps not yet taken: reverberation room test to ISO 354, single-number rating to EN ISO 11654, fire class, and an EPD to EN 15804.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Left: impedance-tube testing of 11–13 mm mycelium cores; the best mixes reached 0.48–0.49 at 1250–1600 Hz. Right: a modelled 25 mm panel with 3.271 kg CO₂e/m². The EPD figure of 6.53 matches a 40 mm stone wool option, not the 25 mm Direct variant. Methods and product dimensions differ. Missing steps include ISO 354 room testing, a rating, fire class and harmonised environmental assessment.">
 <title>Mycelium acoustic panel: tube samples and LCA panel are different products, with documentation steps still missing</title>
 <rect width="1200" height="675" fill="#FAF8F3"/>
 <rect y="540" width="1200" height="135" fill="#E8ECDF"/>
@@ -43,16 +43,12 @@
 <!-- low-frequency band shading -->
 <rect x="92" y="252" width="208" height="216" fill="#F2E3D8" opacity="0.6"/>
 <text x="165" y="440" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#A6481F">≈ 0 below 800 Hz</text>
-<!-- stone wool reference -->
-<path d="M239 283 L330 261 L420 250 L511 250" fill="none" stroke="#14332E" stroke-width="2" stroke-dasharray="7 6"/>
-<g fill="#14332E"><circle cx="239" cy="283" r="4"/><circle cx="330" cy="261" r="4"/><circle cx="420" cy="250" r="4"/><circle cx="511" cy="250" r="4"/></g>
-<text x="380" y="238" font-family="IBM Plex Mono, monospace" font-size="13" fill="#14332E">stone wool 2.5 cm</text>
 <!-- mycelium best mix -->
 <path d="M92 467 L300 467" fill="none" stroke="#3F7A55" stroke-width="3"/>
 <g fill="#3F7A55"><circle cx="359" cy="364" r="5"/><circle cx="391" cy="362" r="5"/></g>
 <text x="400" y="352" font-family="IBM Plex Mono, monospace" font-size="13" fill="#3F7A55">0.49 @ 1600 Hz</text>
 <text x="400" y="390" font-family="IBM Plex Mono, monospace" font-size="13" fill="#3F7A55">wheat husk, 1.3 cm</text>
-<text x="400" y="410" font-family="IBM Plex Mono, monospace" font-size="12" fill="#14332E">points stated in text only</text>
+<text x="400" y="410" font-family="IBM Plex Mono, monospace" font-size="12" fill="#14332E">No room-test comparison</text>
 
 <!-- right: panel -->
 <g>
@@ -62,33 +58,29 @@
   <text x="920" y="112" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">100 × 100 × 2.5 cm</text>
   <text x="920" y="134" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">3.35 kg, 60 years</text>
   <text x="680" y="178" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">LCA: ecoinvent 3.3, ReCiPe</text>
-  <text x="680" y="198" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">vs. stone wool from its EPD</text>
+  <text x="680" y="198" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">Not equivalent to an EPD</text>
 </g>
 
-<!-- bars GWP: scale 6.53 -> 260 px -->
-<g font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">
-  <text x="680" y="246">Global warming, kg CO₂-eq/m²</text>
-  <rect x="680" y="258" width="130" height="30" fill="#3F7A55"/>
-  <text x="820" y="279">3.27 mycelium</text>
-  <rect x="680" y="296" width="260" height="30" fill="#D5DACC" stroke="#14332E" stroke-width="1.5"/>
-  <text x="950" y="317">6.53 stone wool</text>
-
-  <text x="680" y="376">Freshwater eutrophication</text>
-  <rect x="680" y="388" width="260" height="30" fill="#A6481F"/>
-  <text x="950" y="409">≈ 3.2 × mycelium</text>
-  <rect x="680" y="426" width="81" height="30" fill="#D5DACC" stroke="#14332E" stroke-width="1.5"/>
-  <text x="771" y="447">1 × stone wool</text>
-  <text x="680" y="488" fill="#14332E">hotspots: heat treatment and drying</text>
-  <text x="680" y="508" fill="#14332E">electricity; fertiliser in husk crops</text>
+<!-- Model results, deliberately no comparative bars -->
+<g font-family="IBM Plex Mono, monospace" fill="#14332E">
+  <text x="680" y="246" font-size="16">Modelled mycelium panel [1]</text>
+  <rect x="680" y="259" width="430" height="62" rx="6" fill="#E8ECDF" stroke="#3F7A55" stroke-width="2"/>
+  <text x="700" y="284" font-size="19" fill="#3F7A55">3.271 kg CO₂-eq/m²</text>
+  <text x="700" y="307" font-size="14">25 mm panel, ReCiPe LCA</text>
+  <rect x="680" y="344" width="430" height="95" rx="6" fill="#FAF8F3" stroke="#A6481F" stroke-width="2"/>
+  <text x="700" y="369" font-size="15" fill="#A6481F">EPD figure reported by paper [10]</text>
+  <text x="700" y="393" font-size="17">6.53 kg CO₂-eq/m²</text>
+  <text x="700" y="416" font-size="14">Matches 40 mm option, not 25 mm</text>
+  <text x="680" y="477" font-size="15" fill="#A6481F">Not a like-for-like comparison.</text>
+  <text x="680" y="500" font-size="14">Harmonise methods and performance first.</text>
 </g>
-
 <!-- missing steps -->
 <text x="600" y="572" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" fill="#A6481F">NOT YET DONE ON ONE PRODUCT</text>
 <g font-family="IBM Plex Mono, monospace" font-size="15" fill="#14332E" text-anchor="middle">
   <rect x="70" y="590" width="240" height="44" rx="6" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/>
   <text x="190" y="618">ISO 354 room test</text>
   <rect x="340" y="590" width="240" height="44" rx="6" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/>
-  <text x="460" y="618">αw + class, ISO 11654</text>
+  <text x="460" y="618">alpha-w + class, ISO 11654</text>
   <rect x="610" y="590" width="240" height="44" rx="6" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/>
   <text x="730" y="618">Euroclass (TEK17 11-9)</text>
   <rect x="880" y="590" width="240" height="44" rx="6" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/>
