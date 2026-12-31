@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="A process line from left to right: birch particles, the spent substrate after mushroom cultivation, soaking, fibrillation in a twin-screw extruder or a blender, vacuum filtration and hot pressing into a 150 g/m² sheet. Below, a bracket marks that the calculated energy figure of 11 kWh per tonne covers only the extruder step. Soaking, drying, filtering and pressing are not in the energy figure. The best sheet reached 12.5 MPa on a nylon mesh, against 7.2 MPa for kraft pulp on a PVDF filter. On the right, a checklist of what the study did not test: wet strength, water resistance, mould and durability, batch variation, industrial scale and a moulded product.">
+<title>From spent mushroom substrate to fibre sheet: the process, what the energy figure covers, and what was not tested</title>
+<rect width="1200" height="675" fill="#FAF8F3"/>
+<rect y="560" width="1200" height="115" fill="#E8ECDF"/>
+<line x1="0" y1="560" x2="1200" y2="560" stroke="#D5DACC" stroke-width="2"/>
+
+<text x="40" y="64" font-family="IBM Plex Mono, monospace" font-size="20" fill="#14332E">LABORATORY ROUTE [1]</text>
+<text x="40" y="92" font-family="IBM Plex Mono, monospace" font-size="14" fill="#3F7A55">residue after the harvest, used as pretreated wood</text>
+
+<!-- process arrows baseline -->
+<g stroke="#14332E" stroke-width="2" fill="#14332E">
+  <line x1="168" y1="230" x2="196" y2="230"/><path d="M204 230 l-10 -6 v12 z"/>
+  <line x1="340" y1="230" x2="368" y2="230"/><path d="M376 230 l-10 -6 v12 z"/>
+  <line x1="512" y1="230" x2="540" y2="230"/><path d="M548 230 l-10 -6 v12 z"/>
+  <line x1="700" y1="230" x2="728" y2="230"/><path d="M736 230 l-10 -6 v12 z"/>
+</g>
+
+<!-- 1 birch particles -->
+<rect x="40" y="160" width="124" height="140" rx="6" fill="#F2E3D8" stroke="#14332E" stroke-width="2"/>
+<g fill="#FAF8F3" stroke="#14332E" stroke-width="1.5">
+  <rect x="58" y="190" width="30" height="12" transform="rotate(-12 73 196)"/>
+  <rect x="100" y="182" width="34" height="11" transform="rotate(18 117 187)"/>
+  <rect x="64" y="226" width="28" height="11" transform="rotate(25 78 231)"/>
+  <rect x="106" y="230" width="32" height="12" transform="rotate(-20 122 236)"/>
+  <rect x="74" y="262" width="34" height="11" transform="rotate(8 91 267)"/>
+</g>
+<text x="102" y="326" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">birch &lt; 5 mm</text>
+
+<!-- 2 spent substrate with hyphae -->
+<rect x="212" y="160" width="124" height="140" rx="6" fill="#F2E3D8" stroke="#14332E" stroke-width="2"/>
+<g fill="#FAF8F3" stroke="#14332E" stroke-width="1.5">
+  <rect x="230" y="190" width="30" height="12" transform="rotate(-12 245 196)"/>
+  <rect x="272" y="182" width="34" height="11" transform="rotate(18 289 187)"/>
+  <rect x="236" y="226" width="28" height="11" transform="rotate(25 250 231)"/>
+  <rect x="278" y="230" width="32" height="12" transform="rotate(-20 294 236)"/>
+  <rect x="246" y="262" width="34" height="11" transform="rotate(8 263 267)"/>
+</g>
+<g stroke="#3F7A55" stroke-width="1.5" fill="none">
+  <path d="M222 176 q20 20 40 6 t40 14 t26 -4"/>
+  <path d="M220 214 q24 -10 44 8 t44 -6 t20 10"/>
+  <path d="M224 252 q18 14 38 0 t40 8 t24 -6"/>
+  <path d="M230 288 q20 -12 40 0 t40 -4"/>
+</g>
+<text x="274" y="326" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">spent substrate</text>
+<text x="274" y="346" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#3F7A55">74–81 days of fungal growth</text>
+
+<!-- 3 soak -->
+<path d="M396 176 h100 v110 a8 8 0 0 1 -8 8 h-84 a8 8 0 0 1 -8 -8 z" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/>
+<rect x="398" y="206" width="96" height="86" fill="#B5CBA0" opacity="0.7"/>
+<g stroke="#14332E" stroke-width="1.5" fill="none"><path d="M404 206 q12 -8 24 0 t24 0 t24 0 t16 0"/></g>
+<g fill="#F2E3D8" stroke="#14332E" stroke-width="1"><rect x="414" y="236" width="22" height="9"/><rect x="452" y="252" width="24" height="9"/><rect x="424" y="268" width="20" height="8"/></g>
+<text x="446" y="326" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">soak 50 °C</text>
+<text x="446" y="346" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#14332E">2 days, then dry</text>
+
+<!-- 4 fibrillate: extruder -->
+<rect x="560" y="180" width="136" height="50" rx="6" fill="#E8ECDF" stroke="#14332E" stroke-width="2"/>
+<g stroke="#14332E" stroke-width="2" fill="none">
+  <path d="M570 196 q8 -10 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t8 0"/>
+  <path d="M570 214 q8 10 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t8 0"/>
+</g>
+<text x="628" y="252" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#14332E">twin-screw extruder</text>
+<text x="628" y="270" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#3F7A55">28 % solids</text>
+<text x="628" y="296" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#14332E">or blender, 5 %</text>
+<text x="628" y="326" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">fibrillate</text>
+
+<!-- 5 filter + press -> sheet -->
+<path d="M752 176 h104 l-20 46 h-64 z" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/>
+<line x1="772" y1="222" x2="836" y2="222" stroke="#14332E" stroke-width="2" stroke-dasharray="4 4"/>
+<g stroke="#14332E" stroke-width="2" fill="#14332E"><line x1="804" y1="226" x2="804" y2="246"/><path d="M804 254 l-6 -10 h12 z"/></g>
+<rect x="762" y="260" width="84" height="12" fill="#F2E3D8" stroke="#14332E" stroke-width="2"/>
+<g stroke="#3F7A55" stroke-width="1.2"><path d="M768 266 h12 M786 264 h10 M802 268 h12 M820 265 h14"/></g>
+<text x="804" y="296" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#14332E">filter, press 100 °C</text>
+<text x="804" y="326" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">sheet ~150 g/m²</text>
+
+<!-- energy bracket -->
+<g stroke="#A6481F" stroke-width="2" fill="none">
+  <path d="M560 378 v14 h136 v-14"/>
+  <path d="M40 452 v14 h816 v-14"/>
+</g>
+<text x="628" y="416" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#A6481F">11 kWh/t: this step only,</text>
+<text x="628" y="434" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#A6481F">calculated from rated power</text>
+<text x="448" y="494" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">soaking, drying, filtering, pressing: not in the energy figure</text>
+<text x="448" y="522" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" fill="#14332E">best sheet 12.5 MPa (nylon mesh) vs kraft pulp 7.2 MPa (PVDF filter)</text>
+
+<!-- right panel: not tested -->
+<line x1="890" y1="40" x2="890" y2="540" stroke="#D5DACC" stroke-width="2" stroke-dasharray="6 8"/>
+<text x="920" y="64" font-family="IBM Plex Mono, monospace" font-size="20" fill="#14332E">NOT TESTED [1]</text>
+<g font-family="IBM Plex Mono, monospace" font-size="16" fill="#14332E">
+  <rect x="920" y="160" width="26" height="26" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/><text x="960" y="180">wet strength</text>
+  <rect x="920" y="220" width="26" height="26" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/><text x="960" y="240">water resistance</text>
+  <rect x="920" y="280" width="26" height="26" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/><text x="960" y="300">mould, durability</text>
+  <rect x="920" y="340" width="26" height="26" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/><text x="960" y="360">batch variation</text>
+  <rect x="920" y="400" width="26" height="26" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/><text x="960" y="420">industrial scale</text>
+  <rect x="920" y="460" width="26" height="26" fill="#FAF8F3" stroke="#14332E" stroke-width="2"/><text x="960" y="480">moulded product</text>
+</g>
+
+<text x="40" y="610" font-family="IBM Plex Mono, monospace" font-size="15" fill="#14332E">Swamy et al., ACS Sustainable Chem. Eng. 2026 [1]. Laboratory scale, one batch of residue.</text>
+</svg>
